@@ -1,0 +1,101 @@
+body {
+  
+  /* Or use a more specific color or an image */
+  background-image: url(data/pexel.jpg);
+  background-size: cover;
+  /* Adjust this as needed */
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+}
+
+.flex-container {
+  display: flex;  
+  align-items: center;
+}
+
+.nav-item {
+  padding: 10px 15px;
+}
+
+.login-button {
+  padding: 8px 16px;
+  margin-left: auto;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.main-content {
+  text-align: center;
+  padding: 20px;
+}
+
+.login-form {
+  /* Existing styles for your form */
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+  /* This is the new, crucial line */
+  display: none;
+}
+
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+#bot-icon {
+
+  display: block;
+  height: 70px;
+  position: fixed;
+  width: 70px;
+  bottom: 55px;
+  right: 40px;
+  overflow: hidden;
+  z-index: 99999;
+  border-radius: 100px;
+  background: #fecc00;
+  -webkit-box-shadow: 10px 10px 39px -12px rgb(0 0 0 / 75%);
+  -moz-box-shadow: 10px 10px 39px -12px rgba(0, 0, 0, 0.75);
+  box-shadow: 10px 10px 39px -12px rgb(0 0 0 / 75%);
+}
+
+#bot-icon img {
+  width: 70px;
+  height: 70px;
+  cursor: pointer;
+}
+
+.theme-text {
+  width: 40%;
+  right: 96px;
+  top: 260px;
+  position: absolute;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: rgb(92, 255, 97);
+  font-size: 4em;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+ 
+}
